@@ -1,0 +1,528 @@
+phone_number,label,category
+9111234567,spam,Telemarketing
+9119876543,spam,Phishing Attacker
+7070707070,spam,Loan Caller
+7000123456,spam,Lottery Scam
+9115554443,spam,Unknown
+9112223334,spam,Promotion
+9119998887,spam,Fake Support
+9113332221,spam,Marketing
+9114441112,spam,Robocall
+9000011122,safe,Verified
+8000123456,safe,Customer Care
+9876543210,safe,Personal
+9444412345,safe,Bank
+9600012345,safe,Vendor
+9798123456,safe,Friend
+9760012345,safe,Shop
+9500067890,safe,Work
+7700012345,safe,Service
+9812345678,safe,Client
+9880012345,safe,Client
+9342889157,safe,me
+9787259704,safe,Amma
+6369341957,safe,Kiruthika
+7868940104,safe,Appa
+9976699053,safe,mathes sir
+9486143452,safe,kans
+9952235317,safe,rakss
+9515951031,safe,Bank
+9442163516,safe,Personal
+9118714585,spam,Robocall
+9418396687,safe,Bank
+9809347821,safe,Service
+9771223533,safe,Vendor
+9664058219,safe,Bank
+9247228089,safe,Work
+9294653147,safe,Bank
+9521632210,safe,Work
+9114333443,spam,Phishing
+9021121229,safe,Work
+9817250211,safe,Service
+9112145559,spam,Robocall
+9116561298,spam,Telemarketing
+9115413891,spam,Phishing
+9087104072,safe,Personal
+9980284142,safe,Vendor
+9728095193,safe,Work
+9116454298,spam,Telemarketing
+9113313659,spam,Telemarketing
+9523774111,safe,Vendor
+9201787426,safe,Service
+9867287806,safe,Personal
+9958421824,safe,Service
+9272039783,safe,Vendor
+9651521295,safe,Work
+9376597064,safe,Service
+9837163147,safe,Service
+9114758991,spam,Telemarketing
+9119550974,spam,Robocall
+9428090619,safe,Bank
+9282356088,safe,Vendor
+9995012101,safe,Service
+9114964243,spam,Phishing
+9810794268,safe,Work
+9749370422,safe,Service
+9113089346,spam,Telemarketing
+9112060657,spam,Phishing
+9116204742,spam,Telemarketing
+9117269535,spam,Phishing
+9292163801,safe,Bank
+9121461740,safe,Bank
+9611333633,safe,Bank
+9247387285,safe,Vendor
+9111455193,spam,Loan Scam
+9771599423,safe,Personal
+9497568574,safe,Personal
+9425311066,safe,Service
+9860568474,safe,Vendor
+9465199393,safe,Bank
+9317533495,safe,Work
+9113040335,spam,Loan Scam
+9077590775,safe,Service
+9119964496,spam,Robocall
+9112753571,spam,Robocall
+9119620866,spam,Loan Scam
+9200522308,safe,Personal
+9489522371,safe,Service
+9932662824,safe,Personal
+9994204501,safe,Work
+9072578809,safe,Service
+9364061172,safe,Work
+9765452887,safe,Vendor
+9117459640,spam,Robocall
+9153315451,safe,Service
+9913394869,safe,Service
+9945780569,safe,Bank
+9276779441,safe,Vendor
+9120716771,safe,Personal
+9154477926,safe,Bank
+9758827741,safe,Vendor
+9239220765,safe,Service
+9262443445,safe,Work
+9114886339,spam,Telemarketing
+9531533815,safe,Personal
+9129273612,safe,Work
+9083470885,safe,Service
+9377152981,safe,Work
+9800048470,safe,Personal
+9947943950,safe,Personal
+9729780542,safe,Work
+9113125454,spam,Phishing
+9723660471,safe,Work
+9116778276,spam,Phishing
+9706769120,safe,Work
+9145954640,safe,Work
+9479482120,safe,Bank
+9974556483,safe,Service
+9115831991,spam,Loan Scam
+9111816588,spam,Phishing
+9175219167,safe,Bank
+9115770903,spam,Robocall
+9846863208,safe,Vendor
+9737567010,safe,Bank
+9154578876,safe,Personal
+9095681777,safe,Bank
+9113103941,spam,Phishing
+9988854319,safe,Work
+9026563582,safe,Vendor
+9068769297,safe,Bank
+9118098969,spam,Phishing
+9863189817,safe,Personal
+9026548892,safe,Bank
+9116600925,spam,Loan Scam
+9110168357,spam,Telemarketing
+9116380040,spam,Loan Scam
+9725126147,safe,Work
+9392580836,safe,Personal
+9116355356,spam,Phishing
+9880222464,safe,Service
+9120456087,safe,Work
+9110802791,spam,Loan Scam
+9111335056,spam,Loan Scam
+9774499678,safe,Work
+9822168888,safe,Service
+9119819628,spam,Loan Scam
+9199645027,safe,Work
+9119774963,spam,Robocall
+9798756210,safe,Vendor
+9048217739,safe,Bank
+9787143325,safe,Bank
+9644837670,safe,Bank
+9117496671,spam,Telemarketing
+9115619857,safe,Personal
+9117113663,spam,Telemarketing
+9118783429,spam,Robocall
+9322205864,safe,Work
+9118736603,spam,Phishing
+9716039785,safe,Bank
+9833278108,safe,Bank
+9116412865,spam,Robocall
+9116013426,spam,Loan Scam
+9446633197,safe,Bank
+9654104885,safe,Service
+9138386772,safe,Service
+9363605114,safe,Personal
+9119008844,spam,Phishing
+9844981567,safe,Service
+9425329077,safe,Service
+9511098460,safe,Bank
+9189251491,safe,Vendor
+9130158148,safe,Personal
+9992826720,safe,Work
+9116287104,spam,Phishing
+9262842957,safe,Bank
+9233716410,safe,Vendor
+9113625613,spam,Phishing
+9500299247,safe,Service
+9709610715,safe,Personal
+9019236269,safe,Service
+9022103783,safe,Personal
+9680139225,safe,Vendor
+9999609454,safe,Bank
+9113301422,spam,Phishing
+9647550624,safe,Work
+9196668884,safe,Bank
+9117307146,spam,Loan Scam
+9528690691,safe,Bank
+9768648629,safe,Vendor
+9722998346,safe,Bank
+9409738017,safe,Service
+9536315504,safe,Personal
+9116541996,spam,Robocall
+9338687850,safe,Personal
+9433062725,safe,Bank
+9765456646,safe,Personal
+9810311683,safe,Bank
+9118326596,spam,Telemarketing
+9306924140,safe,Service
+9114617823,spam,Telemarketing
+9050463282,safe,Bank
+9437728034,safe,Vendor
+9130943202,safe,Personal
+9744251184,safe,Bank
+9110731037,spam,Phishing
+9420749899,safe,Vendor
+9596545297,safe,Vendor
+9157965698,safe,Personal
+9112078158,spam,Telemarketing
+9762622507,safe,Personal
+9912039134,safe,Service
+9783953082,safe,Vendor
+9214512154,safe,Bank
+9581382637,safe,Personal
+9824247947,safe,Personal
+9112147816,spam,Phishing
+9659878571,safe,Bank
+9150986150,safe,Service
+9306860480,safe,Vendor
+9633728073,safe,Service
+9119678872,spam,Telemarketing
+9360522330,safe,Service
+9519619246,safe,Bank
+9940586528,safe,Bank
+9849514524,safe,Work
+9484968633,safe,Vendor
+9110509133,spam,Robocall
+9759642211,safe,Work
+9575234260,safe,Work
+9111632643,spam,Phishing
+9381569354,safe,Service
+9110532569,spam,Phishing
+9222363598,safe,Personal
+9848867909,safe,Vendor
+9102258976,safe,Service
+9114645403,spam,Phishing
+9013402303,safe,Work
+9083637836,safe,Bank
+9111680265,safe,Work
+9119222095,spam,Telemarketing
+9470419390,safe,Vendor
+9310702160,safe,Work
+9114958713,spam,Telemarketing
+9111923198,spam,Robocall
+9115861314,spam,Loan Scam
+9490966082,safe,Work
+9801448408,safe,Service
+9136219908,safe,Work
+9031513895,safe,Work
+9541632360,safe,Bank
+9807572568,safe,Service
+9588323200,safe,Service
+9110318385,spam,Phishing
+9659453327,safe,Work
+9278360350,safe,Work
+9111731584,spam,Robocall
+9117864483,spam,Loan Scam
+9806511590,safe,Vendor
+9117450599,spam,Phishing
+9752070138,safe,Bank
+9568475023,safe,Bank
+9117424296,spam,Phishing
+9036093003,safe,Service
+9788296956,safe,Work
+9177415397,safe,Service
+9352458988,safe,Work
+9710253913,safe,Bank
+9793423112,safe,Personal
+9755283852,safe,Service
+9178873391,safe,Vendor
+9118774946,spam,Telemarketing
+9118413817,spam,Robocall
+9255839248,safe,Work
+9746182197,safe,Personal
+9118989130,spam,Phishing
+9759583098,safe,Personal
+9111789167,spam,Loan Scam
+9110037962,spam,Loan Scam
+9116903164,spam,Telemarketing
+9433923863,safe,Service
+9306777814,safe,Bank
+9116087521,spam,Robocall
+9111643100,spam,Phishing
+9634028487,safe,Work
+9117596711,spam,Loan Scam
+9183853845,safe,Work
+9115258846,spam,Loan Scam
+9111579335,spam,Loan Scam
+9694226948,safe,Work
+9835709356,safe,Bank
+9119640117,spam,Telemarketing
+9556874995,safe,Work
+9117464973,spam,Telemarketing
+9879020418,safe,Personal
+9873352248,safe,Service
+9113887472,spam,Phishing
+9155915711,safe,Vendor
+9274319047,safe,Personal
+9731650276,safe,Service
+9903638573,safe,Vendor
+9195296035,safe,Personal
+9823036351,safe,Work
+9809055655,safe,Personal
+9119459464,spam,Phishing
+9981974382,safe,Service
+9923359561,safe,Personal
+9639774947,safe,Service
+9932245528,safe,Vendor
+9349953296,safe,Bank
+9113608797,spam,Phishing
+9729646705,safe,Vendor
+9116802392,spam,Loan Scam
+9113708581,spam,Loan Scam
+9134543147,safe,Service
+9288442424,safe,Service
+9390087055,safe,Work
+9587264100,safe,Work
+9323535567,safe,Bank
+9113988147,spam,Robocall
+9111451088,spam,Telemarketing
+9809062199,safe,Personal
+9111263510,spam,Robocall
+9720174808,safe,Bank
+9118915846,spam,Phishing
+9749465540,safe,Work
+9060505480,safe,Bank
+9119068374,spam,Phishing
+9208834939,safe,Work
+9838988982,safe,Work
+9789686140,safe,Work
+9923028954,safe,Bank
+9530480151,safe,Work
+9112037733,spam,Loan Scam
+9110347134,spam,Phishing
+9117498305,spam,Loan Scam
+9113778170,spam,Telemarketing
+9675119572,safe,Bank
+9602796264,safe,Personal
+9118445787,spam,Loan Scam
+9477180958,safe,Service
+9469161436,safe,Work
+9117334990,spam,Telemarketing
+9112651805,spam,Robocall
+9299644464,safe,Bank
+9927511391,safe,Vendor
+9410539430,safe,Service
+9227951396,safe,Vendor
+9097190815,safe,Vendor
+9114041422,spam,Phishing
+9110554774,spam,Loan Scam
+9145829690,safe,Work
+9116750401,spam,Telemarketing
+9304682256,safe,Work
+9111408175,spam,Phishing
+9171194527,safe,Work
+9577758420,safe,Work
+9862859388,safe,Personal
+9881933220,safe,Service
+9116773707,spam,Phishing
+9110413004,spam,Loan Scam
+9050659685,safe,Service
+9393398040,safe,Personal
+9283707902,safe,Bank
+9117208486,spam,Loan Scam
+9112473682,spam,Loan Scam
+9115008019,spam,Telemarketing
+9028259138,safe,Service
+9567573510,safe,Work
+9117661121,spam,Robocall
+9777292595,safe,Service
+9112559510,spam,Telemarketing
+9112475012,spam,Telemarketing
+9115019486,spam,Robocall
+9905869026,safe,Service
+9112087512,spam,Telemarketing
+9112449257,spam,Loan Scam
+9348833903,safe,Bank
+9184507042,safe,Work
+9944970100,safe,Service
+9073055716,safe,Service
+9663853087,safe,Vendor
+9681567973,safe,Service
+9297969804,safe,Bank
+9116415791,spam,Robocall
+9273202759,safe,Service
+9452524387,safe,Work
+9773446770,safe,Bank
+9079719415,safe,Bank
+9670786781,safe,Bank
+9115064222,spam,Telemarketing
+9327705244,safe,Bank
+9762345249,safe,Service
+9114245260,spam,Robocall
+9186352361,safe,Bank
+9118732019,spam,Robocall
+9407931423,safe,Vendor
+9495549656,safe,Bank
+9426048659,safe,Personal
+9111094652,safe,Personal
+9218285734,safe,Vendor
+9118610313,spam,Phishing
+9454005588,safe,Service
+9511530548,safe,Work
+9156000620,safe,Vendor
+9086315280,safe,Vendor
+9202276134,safe,Bank
+9118447851,spam,Loan Scam
+9114089170,spam,Phishing
+9408868086,safe,Work
+9114132750,spam,Loan Scam
+9558036500,safe,Vendor
+9202454183,safe,Bank
+9111599475,spam,Robocall
+9111032307,spam,Phishing
+9238457346,safe,Work
+9379681742,safe,Bank
+9118269857,spam,Telemarketing
+9991663041,safe,Vendor
+9110379928,spam,Telemarketing
+9117812775,spam,Robocall
+9115483216,spam,Loan Scam
+9874748814,safe,Personal
+9154509488,safe,Vendor
+9110057899,spam,Phishing
+9113753748,spam,Loan Scam
+9240001463,safe,Personal
+9215278317,safe,Vendor
+9118497566,spam,Telemarketing
+9764509125,safe,Service
+9064722277,safe,Service
+9801738219,safe,Vendor
+9118196289,spam,Robocall
+9115294710,spam,Loan Scam
+9891260289,safe,Personal
+9155208611,safe,Bank
+9111144504,spam,Telemarketing
+9261607655,safe,Bank
+9859572178,safe,Vendor
+9049067835,safe,Bank
+9010154574,safe,Bank
+9105239625,safe,Bank
+9119357510,spam,Telemarketing
+9626269111,safe,Bank
+9661004855,safe,Service
+9508776508,safe,Service
+9034530067,safe,Work
+9467966801,safe,Vendor
+9279004895,safe,Bank
+9113120646,spam,Robocall
+9119559847,spam,Telemarketing
+9533287830,safe,Personal
+9116770640,spam,Loan Scam
+9985196429,safe,Bank
+9114408674,spam,Telemarketing
+9706783645,safe,Bank
+9110599510,spam,Loan Scam
+9692140991,safe,Vendor
+9119012113,spam,Telemarketing
+9941037816,safe,Bank
+9317445634,safe,Bank
+9918362798,safe,Personal
+9116943354,spam,Loan Scam
+9111268347,spam,Telemarketing
+9214783500,safe,Bank
+9115826844,spam,Telemarketing
+9505732159,safe,Vendor
+9115476638,spam,Loan Scam
+9110491516,spam,Loan Scam
+9358612098,safe,Bank
+9110991743,spam,Telemarketing
+9112026889,spam,Loan Scam
+9253953763,safe,Vendor
+9116394261,spam,Phishing
+9389604788,safe,Work
+9117946875,spam,Phishing
+9305706001,safe,Service
+9115357656,spam,Phishing
+9988915546,safe,Personal
+9794072517,safe,Work
+9114928977,spam,Robocall
+9096862494,safe,Work
+9981202956,safe,Bank
+9562809229,safe,Service
+9406549269,safe,Bank
+9099561162,safe,Service
+9175978856,safe,Vendor
+9112881120,spam,Telemarketing
+9432273552,safe,Work
+9038879849,safe,Service
+9754192300,safe,Work
+9114188250,spam,Telemarketing
+9346111487,safe,Personal
+9110872626,spam,Loan Scam
+9112806173,spam,Telemarketing
+9119725220,spam,Loan Scam
+9111070745,spam,Phishing
+9824155385,safe,Vendor
+9119259979,spam,Telemarketing
+9489039911,safe,Bank
+9111538355,spam,Robocall
+9114287042,spam,Loan Scam
+9118476751,spam,Loan Scam
+9610107020,safe,Vendor
+9830449391,safe,Work
+9175467481,safe,Bank
+9119866434,spam,Loan Scam
+9370319680,safe,Personal
+9113308732,spam,Robocall
+9118188703,spam,Phishing
+9245611597,safe,Bank
+9432946953,safe,Work
+9422175327,safe,Personal
+9597432505,safe,Bank
+9117299930,spam,Phishing
+9314097840,safe,Vendor
+9105851195,safe,Work
+9684906547,safe,Work
+9303603429,safe,Service
+9382357894,safe,Personal
+9894728670,safe,Vendor
+9115743141,spam,Loan Scam
+9341843010,safe,Vendor
+9408513011,safe,Work
+9110491910,spam,Loan Scam
+9110633132,spam,Loan Scam
+9255837776,safe,Personal
+9112023998,spam,Robocall
+9353126979,safe,Vendor
+9819523673,safe,Work
